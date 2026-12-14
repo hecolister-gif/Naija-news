@@ -1,1 +1,35 @@
+[build]
+  publish = "."
+
+# Same-site feed proxies (tried first; api.allorigins.win is the fallback)
+[[redirects]]
+  from = "/feeds/google"
+  to = "https://news.google.com/rss/search?q=Nigeria&hl=en-NG&gl=NG&ceid=NG:en"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/feeds/bbc"
+  to = "https://feeds.bbci.co.uk/pidgin/rss.xml"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/feeds/punch"
+  to = "https://punchng.com/feed/"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/feeds/vanguard"
+  to = "https://www.vanguardngr.com/feed/"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/feeds/dailypost"
+  to = "https://dailypost.ng/feed/"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/feeds/legit"
+  to = "https://www.legit.ng/rss/all.rss"
+  status = 200
+  force = true
 

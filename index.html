@@ -1,1 +1,868 @@
 
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NaijaNews - Nigeria's #1 Automated News Platform</title>
+<meta name="description" content="Latest Nigeria news: politics, entertainment, sports, business, Lagos, Abuja and tech headlines, updated automatically all day.">
+<meta name="keywords" content="Nigeria news, Naija news, Tinubu, Super Eagles, Nollywood, Afrobeats, dollar to naira, Lagos, Abuja">
+<meta name="theme-color" content="#0a7a2f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NaijaNews">
+<meta property="og:title" content="NaijaNews - Nigeria's #1 Automated News Platform">
+<meta property="og:description" content="Latest Nigeria news, updated automatically all day.">
+<meta property="og:url" content="/">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Paste your Google Search Console tag here: <meta name="google-site-verification" content="..."> -->
+<link rel="canonical" href="/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%230a7a2f%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%20fill%3D%22%23e8b512%22%20text-anchor%3D%22middle%22%3ENN%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<style>
+:root{--g:#0a7a2f;--gd:#075a23;--gold:#e8b512;--bg:#f4f5f4;--card:#fff;--tx:#151a16;--mut:#647067;--line:#e1e5e2;--red:#c4161c}
+body.dark{--bg:#0f1310;--card:#181e1a;--tx:#e9eeea;--mut:#9aa89e;--line:#2b342e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+[hidden]{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:0 14px}
+h1,h2,h3,h4{line-height:1.25;font-family:Georgia,"Times New Roman",serif}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{width:100%;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+input[type=checkbox]{width:auto}
+button{cursor:pointer}
+.btn{background:var(--g);color:#fff;border:0;border-radius:6px;padding:9px 16px;font-weight:600;display:inline-block}
+.btn.gold{background:var(--gold);color:#17200f}.btn.red{background:var(--red)}.btn.sm{padding:4px 10px;font-size:13px}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:60}
+.topbar{background:#08120b;color:#fff;font-size:13px}
+.topbar .wrap{display:flex;gap:6px 16px;align-items:center;flex-wrap:wrap;padding-top:5px;padding-bottom:5px}
+.ticker{flex:1 1 260px;display:flex;gap:8px;min-width:0;align-items:center}
+.ticker b{background:var(--red);padding:0 7px;border-radius:3px;font-size:11px}
+.ticker-view{overflow:hidden;flex:1;white-space:nowrap}
+#ticker{display:inline-block;padding-left:100%;animation:scroll 60s linear infinite}
+#ticker:hover{animation-play-state:paused}
+#ticker a{margin-right:48px}
+@keyframes scroll{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){#ticker{animation:none;padding:0}}
+.header{position:sticky;top:0;z-index:40;background:var(--g);color:#fff;border-bottom:3px solid var(--gold)}
+.header>.wrap{display:flex;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px}
+.logo{font:800 26px Georgia,serif;line-height:1.1}.logo span{color:var(--gold)}
+.logo small{display:block;font:500 11px system-ui,sans-serif;opacity:.85}
+.tools button{background:rgba(255,255,255,.15);border:0;border-radius:50%;width:38px;height:38px;margin-left:6px;color:#fff}
+.search{background:var(--gd);padding:8px 0;position:relative}.search input{color:var(--tx)}
+#suggest a{display:block;padding:8px 12px;background:var(--card);color:var(--tx);border-bottom:1px solid var(--line);font-size:14px}
+.nav{background:var(--gd)}
+.nav .wrap{display:flex;overflow-x:auto;scrollbar-width:none}
+.nav a{padding:9px 12px;font-size:14px;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent}
+.nav a.on,.nav a:hover{border-color:var(--gold);color:var(--gold)}
+.statusbar{display:flex;justify-content:flex-end;gap:10px;align-items:center;font-size:13px;color:var(--mut);padding-top:8px;padding-bottom:8px}
+.ad{text-align:center;margin-bottom:14px}
+[data-ad]{border:1px dashed var(--line);color:var(--mut);font-size:12px;padding:18px 8px;border-radius:6px;overflow:hidden}
+.wrap[data-ad]{max-width:1172px;margin:0 14px 14px}@media(min-width:1200px){.wrap[data-ad]{margin:0 auto 14px}}
+main{min-height:60vh;padding-bottom:40px;outline:0}
+.sec{margin:30px 0 14px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:end}
+.sec h2{font-size:21px;border-bottom:4px solid var(--g);padding-bottom:5px;margin-bottom:-2px}
+.sec a{font-size:13px;color:var(--g);font-weight:700;padding-bottom:6px}
+body.dark .sec a,body.dark .source a{color:#4bd077}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hero{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.hero .side{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero .big h3{font-size:25px}.hero .side h3{font-size:14px}.hero .side .meta{font-size:11px}
+@media(min-width:900px){.hero{grid-template-columns:1.15fr 1fr;align-items:start}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover h3{color:var(--g)}
+.thumb{aspect-ratio:16/9;width:100%;object-fit:cover;background:#dde3df}
+.card .body{padding:10px 12px 12px}
+.card h3{font-size:17px;margin:6px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:12px;color:var(--mut)}
+.badge{display:inline-block;background:var(--g);color:#fff;font-size:10.5px;font-weight:700;text-transform:uppercase;padding:1px 8px;border-radius:3px}
+.c-breaking{background:#c4161c}.c-politics{background:#1d4ed8}.c-entertainment{background:#9d2bb5}.c-nollywood{background:#7c2d92}.c-afrobeats{background:#c2410c}.c-sports{background:#0a7a2f}.c-business{background:#8a6500}.c-lagos{background:#0e7490}.c-abuja{background:#475569}.c-tech{background:#4338ca}.c-opinion{background:#3f3f46}
+.layout{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.layout{grid-template-columns:minmax(0,1fr) 300px}.layout .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:14px}
+.box h3{font-size:17px;margin-bottom:8px}
+.trend{list-style:none;counter-reset:n}
+.trend li{counter-increment:n;display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:600}
+.trend li:before{content:"🔥" counter(n);color:var(--red);font-weight:800;white-space:nowrap}
+.rate{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0}.rate b{font-size:19px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 13px;font-size:13px;font-weight:600}
+.pill.on{background:var(--g);color:#fff;border-color:var(--g)}
+.article h1{font-size:clamp(25px,5vw,36px);margin:10px 0}
+.article h2{font-size:21px;margin:24px 0 8px}
+.article p{margin-bottom:14px;font-size:17px}.article ul{padding-left:20px;margin-bottom:14px}
+.article .feature,.article iframe{width:100%;aspect-ratio:16/9;object-fit:cover;border:0;border-radius:8px;margin:14px 0}
+.crumbs{font-size:13px;color:var(--mut);margin-top:6px}
+.source{border-left:4px solid var(--gold);background:var(--card);padding:12px 14px;margin:18px 0}.source a{color:var(--g);font-weight:700}
+.note{font-size:13px;color:var(--mut)}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin-bottom:8px}summary{font-weight:700;cursor:pointer}
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.prevnext{display:flex;gap:12px;justify-content:space-between;margin:20px 0;font-size:14px;font-weight:600}.prevnext a{max-width:48%}
+.form{display:grid;gap:10px;max-width:640px}.form label{font-size:13px;font-weight:700;display:grid;gap:4px}.form label.check{display:flex;gap:8px;align-items:center}
+.comment{border-bottom:1px solid var(--line);padding:10px 0}
+.empty{padding:26px;text-align:center;border:1px dashed var(--line);border-radius:8px;color:var(--mut);grid-column:1/-1}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0}@media(min-width:800px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}.stats b{display:block;font-size:22px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.list .box{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.footer{background:#08150c;color:#cfe0d4;padding:32px 0 18px;border-top:4px solid var(--gold);font-size:14px}
+.fgrid{display:grid;gap:24px;grid-template-columns:1fr}@media(min-width:760px){.fgrid{grid-template-columns:2fr 1fr 1fr 2fr}}
+.footer h3,.footer h4{color:#fff;margin-bottom:8px}.footer .fgrid>div>a{display:block;padding:3px 0}
+.footer input{color:#111;background:#fff;margin-bottom:8px}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.social a{border:1px solid #2f4a38;border-radius:5px;padding:3px 9px}
+.copy{text-align:center;margin-top:24px;font-size:12px}
+#popup{position:fixed;bottom:14px;left:14px;right:14px;max-width:380px;background:var(--card);border:2px solid var(--red);border-radius:10px;padding:14px;z-index:50;box-shadow:0 8px 30px #0006}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:9px 18px;border-radius:99px;font-size:14px;z-index:70;opacity:0;pointer-events:none;transition:.3s;max-width:90vw;text-align:center}
+#toast.show{opacity:1}
+</style>
+<script type="application/ld+json" id="ld"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<div class="topbar"><div class="wrap">
+  <span id="today"></span><span id="weather">Lagos —</span>
+  <div class="ticker"><b id="tickLabel">LATEST</b><div class="ticker-view"><div id="ticker"></div></div></div>
+</div></div>
+<header class="header"><div class="wrap">
+  <a class="logo" href="#/">🇳🇬 Naija<span>News</span><small>Nigeria's #1 Automated News Platform</small></a>
+  <div class="tools">
+    <button id="searchBtn" aria-label="Search">🔍</button>
+    <button id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</div>
+<div id="searchBox" class="search" hidden><div class="wrap">
+  <input id="q" type="search" placeholder="Search news… e.g. Super Eagles" autocomplete="off" aria-label="Search news">
+  <div id="suggest"></div>
+</div></div>
+<nav class="nav"><div class="wrap" id="nav"></div></nav>
+</header>
+<div class="wrap statusbar"><span id="updated">Not updated yet</span><button id="refreshBtn" class="btn sm">↻ Auto-Refresh</button></div>
+<div class="wrap ad" data-ad="top">Advertisement</div>
+<main id="app" class="wrap" tabindex="-1"></main>
+<footer class="footer"><div class="wrap">
+  <div class="fgrid">
+    <div><h3>🇳🇬 NaijaNews</h3><p>Automated Nigerian headlines with links back to the original publishers.</p><div id="social" class="social"></div></div>
+    <div><h4>Company</h4><a href="#/page/about">About</a><a href="#/page/contact">Contact</a><a href="#/page/advertise">Advertise With Us</a></div>
+    <div><h4>Legal</h4><a href="#/page/privacy">Privacy</a><a href="#/page/terms">Terms</a><a href="#/page/sitemap">Sitemap</a><a href="#/admin">Admin</a></div>
+    <div><h4>Newsletter</h4>
+      <form id="newsletter" name="newsletter" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="newsletter">
+        <input type="email" name="email" placeholder="Your email" required aria-label="Email">
+        <button class="btn gold">Subscribe</button>
+        <p id="nlMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <p class="copy">© <span id="year"></span> <span class="sitename">NaijaNews</span>. All rights reserved.</p>
+</div></footer>
+<form name="contact" data-netlify="true" hidden><input name="name"><input name="email"><textarea name="message"></textarea></form>
+<div id="popup" hidden role="dialog" aria-label="Breaking news"></div>
+<div id="toast" role="status"></div>
+<noscript>Please enable JavaScript to read NaijaNews.</noscript>
+<script>
+/* Settings, categories, sources and starter content */
+const CATS = {breaking:'Breaking News',politics:'Politics',entertainment:'Entertainment',sports:'Sports',business:'Business',lagos:'Lagos',abuja:'Abuja',tech:'Tech',nollywood:'Nollywood',afrobeats:'Afrobeats',opinion:'Opinion'};
+
+const SOURCES = {
+  google:{name:'Google News',urls:['https://news.google.com/rss/search?q=Nigeria&hl=en-NG&gl=NG&ceid=NG:en']},
+  bbc:{name:'BBC Pidgin',urls:['https://feeds.bbci.co.uk/pidgin/rss.xml','https://www.bbc.com/pidgin/index.xml']},
+  punch:{name:'Punch',urls:['https://punchng.com/feed/']},
+  vanguard:{name:'Vanguard',urls:['https://www.vanguardngr.com/feed/']},
+  dailypost:{name:'Daily Post',urls:['https://dailypost.ng/feed/']},
+  legit:{name:'Legit.ng',urls:['https://www.legit.ng/rss/all.rss']}
+};
+
+const DEFAULT_CONFIG = {
+  siteName:'NaijaNews', siteUrl:'',
+  description:'Latest Nigeria news: politics, entertainment, sports, business, Lagos, Abuja and tech headlines, updated automatically all day.',
+  gaId:'', gsc:'', adCode:'',
+  auto:true, interval:30, maxPerFetch:30, publisherImages:true,
+  sources:Object.keys(SOURCES),
+  keywords:['Tinubu','Wizkid','Super Eagles','Dollar','BBNaija'],
+  officialRate:'', blackRate:'', blackDate:'',
+  images:{},                     // optional per-category fallback photo URLs (e.g. Unsplash)
+  social:{X:'',Facebook:'',Instagram:'',YouTube:'',TikTok:''},
+  contactEmail:''
+};
+
+/* Starter explainers: shown only until real headlines arrive. [category,title,[paragraphs],[5 points],source,link] */
+const DEMO = [
+['politics','Explainer: How the National Assembly turns a bill into law',['Nigeria’s National Assembly has two chambers: a Senate with 109 members and a House of Representatives with 360 members.','A bill usually passes a first reading, a second reading, committee work and a third reading. Both chambers must agree on the same text before it goes to the President.','This matters because taxes, budgets and many public services depend on what lawmakers approve.'],['The Senate has 109 members','The House has 360 members','Committees study bills in detail','Both chambers must agree','The President’s assent makes it law'],'National Assembly','https://nass.gov.ng'],
+['politics','Explainer: Tinubu’s 2023 economic reforms and why prices dey matter',['President Bola Tinubu took office on 29 May 2023 and announced the end of the petrol subsidy that same day. Weeks later, the Central Bank moved to unify the foreign exchange windows.','Government said the changes would free money for investment. Many households felt higher transport and food costs.','To judge the reforms, people dey watch inflation, the naira rate and wages.'],['Tinubu took office in May 2023','Petrol subsidy removal was announced','FX windows were unified','Living costs became a major issue','Inflation and wages are key things to watch'],'State House','https://statehouse.gov.ng'],
+['sports','Super Eagles: Nigeria’s three Africa Cup of Nations triumphs',['The Super Eagles have won the Africa Cup of Nations three times: in 1980, 1994 and 2013.','The 1980 win came on home soil. In 1994 the team lifted the trophy in Tunisia, and in 2013 Stephen Keshi coached them to victory in South Africa.','Those wins still set the standard fans expect from every new squad.'],['First title came in 1980','Second title came in 1994','Third title came in 2013','Keshi won it as player and coach','Fans expect a fourth'],'CAF','https://www.cafonline.com'],
+['sports','Premier League: Why Nigerians follow English football so closely',['English Premier League matches fill viewing centres across Nigeria every weekend.','Nigerian players such as Nwankwo Kanu and Jay-Jay Okocha helped build that bond, and new generations continue it.','For many fans, club loyalty is serious business and Monday banter is part of the fun.'],['Viewing centres are popular','Kanu starred for Arsenal','Okocha shone at Bolton','Club rivalry drives banter','Kickoffs often fall in the Nigerian afternoon'],'Premier League','https://www.premierleague.com'],
+['afrobeats','Afrobeats to the world: From Lagos to the Grammys',['Nigerian pop music, widely called Afrobeats, now fills arenas far from home.','Burna Boy won a Grammy in 2021 for his album Twice as Tall, while Wizkid’s Essence with Tems became a global hit. Davido has also built a large international following.','The growth brings money and attention to songwriters, producers and dancers.'],['Lagos is a major music hub','Burna Boy won a Grammy in 2021','Essence became a global hit','Davido has a wide following','The industry creates many jobs'],'Recording Academy','https://www.grammy.com'],
+['nollywood','Nollywood: How Nigeria built one of the world’s busiest film industries',['Nollywood grew from home video in the early 1990s, with Living in Bondage often described as the turning point.','Today films reach viewers through cinemas, streaming services and YouTube.','Piracy and funding remain big challenges for producers.'],['Home video drove early growth','Living in Bondage was a landmark','Streaming opened new markets','YouTube is now a major outlet','Piracy still hurts earnings'],'National Film and Video Censors Board','https://www.nfvcb.gov.ng'],
+['business','Dollar to Naira: What official and black market rates mean',['The official rate comes from the regulated foreign exchange market. The parallel or “black market” rate is what informal dealers quote.','A wide gap between them encourages people to move money outside official channels. A smaller gap usually shows better access to dollars.','Because Nigeria imports many goods, the rate affects prices in the market.'],['Official rates come from the regulated market','Parallel rates are informal','The gap shows pressure on supply','Imports make the rate important','Always confirm before you exchange'],'Central Bank of Nigeria','https://www.cbn.gov.ng'],
+['business','Fuel and refining: Why the Dangote refinery matters',['The Dangote Petroleum Refinery in Lagos began producing fuels in 2024, starting petrol supply later that year.','Nigeria long exported crude oil while importing refined fuel. Local refining can reduce that dependence.','Pump prices still depend on crude costs, the exchange rate, transport and competition.'],['Refinery is located in Lagos','Production began in 2024','Nigeria previously relied on imports','Exchange rate still affects cost','Competition can influence pump price'],'NMDPRA','https://www.nmdpra.gov.ng'],
+['lagos','Lagos transport: What the Blue and Red rail lines change',['Lagos opened the first phase of the Blue Line in 2023, and the Red Line started passenger service in 2024.','Rail gives commuters another option apart from long hours for road.','The full benefit depends on reliable service and good bus and ferry links.'],['Blue Line opened in 2023','Red Line followed in 2024','Rail can cut commute stress','Connections are important','LAMATA oversees the network'],'LAMATA','https://lamata.lagosstate.gov.ng'],
+['abuja','Abuja: How the Federal Capital Territory became Nigeria’s seat of power',['The government formally moved the capital from Lagos to Abuja on 12 December 1991.','Abuja sits near the centre of the country and was planned to be neutral ground for Nigeria’s many peoples.','Fast growth has raised demand for housing, transport and water in satellite towns.'],['Capital moved in December 1991','Lagos was the former capital','Location is central','Satellite towns are growing','FCT Administration manages the territory'],'FCTA','https://fcta.gov.ng'],
+['tech','Naija tech: How fintech changed the way we pay',['Bank transfers, POS agents and payment apps are now part of daily life in Nigeria.','Companies such as Paystack, which Stripe agreed to buy in 2020, and Flutterwave drew global attention to Lagos tech.','Users should protect their PINs and never share one-time codes.'],['Transfers are now common','POS agents widen access','Stripe agreed to buy Paystack in 2020','Flutterwave is a major player','Never share your OTP'],'CBN','https://www.cbn.gov.ng'],
+['opinion','Opinion: Check before you share that “breaking” message',['A forwarded message can travel across Nigeria before anyone checks am.','Before you share, ask who published it, when it happened and whether trusted outlets report the same thing. Old photos are often reused for new stories.','Our view: a few seconds of checking can protect your family and community.'],['Check the original publisher','Confirm the date','Compare trusted outlets','Be careful with old photos','No sure, no share'],'NaijaNews Desk','']
+];
+</script>
+<script>
+/* Storage, helpers, feed fetching and automatic post generation */
+const $ = (s,r=document)=>r.querySelector(s), $$ = (s,r=document)=>[...r.querySelectorAll(s)];
+const store = {
+  get(k,d){try{const v=localStorage.getItem('nn_'+k);return v?JSON.parse(v):d}catch(e){return d}},
+  set(k,v){try{localStorage.setItem('nn_'+k,JSON.stringify(v));return true}catch(e){return false}}
+};
+const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u=>/^https?:\/\//i.test(u||'')?u:'';
+const videoIdOf = s=>{const m=String(s||'').match(/(?:v=|youtu\.be\/|embed\/|shorts\/|^)([\w-]{11})(?![\w-])/);return m?m[1]:''};
+
+let config = Object.assign({},DEFAULT_CONFIG,store.get('config',{}));
+let posts = store.get('posts',[]);
+let deleted = store.get('deleted',[]);
+let views = store.get('views',{});
+
+function save(){
+  const keep = posts.filter(p=>p.manual||p.pinned||p.breaking);
+  const rest = posts.filter(p=>!keep.includes(p)).slice(0,Math.max(0,300-keep.length));
+  posts = keep.concat(rest).sort((a,b)=>b.date-a.date);
+  while(!store.set('posts',posts) && posts.length>50) posts.length = Math.floor(posts.length*.8);
+  store.set('deleted',deleted.slice(-500));
+}
+
+function timeAgo(t){
+  const s=Math.max(0,(Date.now()-t)/1000);
+  const f=(n,u)=>`${n} ${u}${n==1?'':'s'} ago`;
+  if(s<60) return 'just now';
+  if(s<3600) return f(Math.floor(s/60),'min');
+  if(s<86400) return f(Math.floor(s/3600),'hour');
+  return f(Math.floor(s/86400),'day');
+}
+const fmtViews = n=>(n>=1000?(n/1000).toFixed(1).replace(/\.0$/,'')+'k':n)+(n==1?' view':' views');
+const fmtDate = t=>new Date(t).toLocaleDateString('en-NG',{timeZone:'Africa/Lagos',day:'numeric',month:'long',year:'numeric'});
+
+/* ---------- Automatic categorising and writing ---------- */
+const RULES = [
+ ['politics',/\b(tinubu|politic\w*|senate|senators?|apc|pdp|inec|election\w*|governor\w*|minister\w*|president\w*|national assembly|atiku|obi)\b/i],
+ ['nollywood',/\b(nollywood|bbnaija|big brother|actor|actress|movie|film)\b/i],
+ ['afrobeats',/\b(wizkid|davido|burna|afrobeats?|tems|rema|asake|album|singer|rapper)\b/i],
+ ['sports',/\b(super eagles|super falcons|osimhen|football\w*|afcon|fifa|caf|premier league|lookman|match|coach)\b/i],
+ ['business',/\b(dollar|naira|fuel|petrol|business|cbn|inflation|stocks?|econom\w*|dangote|nnpc|tax\w*|bank\w*)\b/i],
+ ['tech',/\b(tech\w*|startups?|fintech|artificial intelligence|internet|apps?|cyber\w*|telecoms?|mtn)\b/i],
+ ['lagos',/\b(lagos|ikeja|lekki|sanwo-olu)\b/i],
+ ['abuja',/\b(abuja|fct|wike)\b/i],
+ ['entertainment',/\b(music\w*|celebrity|comedian|entertainment)\b/i]
+];
+const categorize = t=>(RULES.find(r=>r[1].test(t))||['breaking'])[0];
+
+const slugify = s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,80)||'story';
+const normTitle = s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'');
+function hash(s){let h=5381;for(const c of s)h=(h*33^c.charCodeAt(0))>>>0;return h.toString(36)}
+const STOP = new Set('the a an and or of to in on for with from at by is are was be as his her their its after over says say said new how why what will has have dey don wey di for make'.split(' '));
+
+function seo(p){
+  const words=[...new Set(p.title.replace(/[^\p{L}\p{N}\s-]/gu,'').split(/\s+/).filter(w=>w.length>2&&!STOP.has(w.toLowerCase())))];
+  p.slug = p.slug || `${slugify(p.title)}-${hash(p.title).slice(0,4)}`;
+  p.seoTitle = `${p.title.slice(0,60)}${p.title.length>60?'…':''} | ${config.siteName}`;
+  let d = p.manual&&p.summary ? p.summary : `${CATS[p.cat]} update: ${p.title}. See the key points, common questions and a link to the original ${p.source||config.siteName} report.`;
+  d=d.replace(/\s+/g,' ').trim();
+  p.meta = d.length>155 ? d.slice(0,154).replace(/\s+\S*$/,'')+'…' : d;
+  p.tags = [...new Set([CATS[p.cat],'Nigeria',...words.slice(0,4)])];
+  return p;
+}
+
+/* Context is general background for the category. It never states new facts about the story. */
+const CONTEXT = {
+ politics:['government decisions and party moves can affect policy, public money and daily life','look out for an official statement, reactions from the other parties and any action by the National Assembly or the courts'],
+ business:['money matters like this can touch food prices, transport fare, jobs and how small businesses plan','watch for figures from the Central Bank, the National Bureau of Statistics or the company concerned'],
+ sports:['Nigerians follow sport with passion, and results, injuries and transfers quickly become big talking points','check for team announcements, official fixtures and comments from coaches or players'],
+ entertainment:['Nigerian entertainment has a large audience at home and abroad, and it supports many jobs','look for a statement from the people involved before believing rumours'],
+ nollywood:['Nollywood is one of the country’s biggest creative industries and fans follow its people closely','look for a statement from the actors, producers or organisers'],
+ afrobeats:['Afrobeats is one of Nigeria’s best known exports, so news about the music and its stars travels fast','look out for comments from the artiste, the record label or event organisers'],
+ lagos:['Lagos is Nigeria’s commercial nerve centre, so changes there can affect millions of residents and businesses','watch for updates from the Lagos State Government and the relevant agencies'],
+ abuja:['Abuja is the seat of the Federal Government, and events there can affect residents and national policy','watch for updates from the FCT Administration or the relevant federal agency'],
+ tech:['technology increasingly shapes how Nigerians pay, work, learn and communicate','check the company or regulator for details on who is affected and when'],
+ breaking:['developing stories can change quickly, and early details are sometimes incomplete','wait for confirmation from the authorities and other trusted outlets'],
+ opinion:['public debate helps citizens think through issues that affect them','compare different views and check the facts behind each one']
+};
+
+function content(p){
+  const label=CATS[p.cat], src=p.source||config.siteName, [why,next]=CONTEXT[p.cat]||CONTEXT.breaking, day=fmtDate(p.date);
+  if(p.demo) return {summary:p.paras, details:[`This is a background explainer from the NaijaNews desk, not a live news report. Figures and policies can change, so check ${src} for the latest position.`], points:p.points,
+    faqs:[['What is this article about?',p.paras[0]],['Why does it matter?',p.paras[p.paras.length-1]],['Where can I confirm the details?',`Visit ${src}${p.link?' using the source link on this page':''}.`]]};
+  const summary = p.summary ? p.summary.split(/\n+/).filter(Boolean) : [
+    `According to reports from ${src}, there is a new ${label.toLowerCase()} story with the headline “${p.title}”. ${src} published or listed it on ${day}. This page is an automatic brief from ${config.siteName}: it tells you what the headline is about, gives you general background and points you to the original report, where you can read the full account.`,
+    `What happened? The headline above is the main information we are passing on. We have not independently checked the claims, and a headline alone cannot show every side of a story. Names, figures, dates and quotes should be confirmed from the publisher before you repeat them to other people.`,
+    `Why e matter? In general, ${why}. That is why stories under ${label} deserve a careful read, especially when they may affect your money, safety, work or community.`,
+    `What are Nigerians saying? We have not collected or verified any public reactions to this particular story, so we will not put words in anybody’s mouth. If you get something to say, drop your comment below and keep am respectful. You can also share this page so family and friends fit read the source for themselves.`,
+    `What next? For this kind of story, ${next}.`];
+  return {summary,
+    details: p.body ? p.body.split(/\n+/).filter(Boolean) : [
+      `The report was listed under the headline “${p.title}”. Our system placed it in ${label} by matching words in that headline.`,
+      `For the complete details, including who was involved, what was said and any response from affected parties, open the original ${src} report using the source box below.`,
+      `As background, ${why}. To follow the story, ${next}.`,
+      `Stories can be updated or corrected after first publication. If what you read here differs from the publisher’s latest version, rely on the latest version and check other trusted outlets.`],
+    points:[`Headline: ${p.title}`,`Source: ${src}`,`Date listed: ${day}`,`Category: ${label}`,'Read the original report before drawing conclusions'],
+    faqs:[
+      ['What is this story about?',`It is about the headline “${p.title}”, reported by ${src}.`],
+      ['Why does it matter to Nigerians?',`In general, ${why}.`],
+      ['Where can I read the full report?',p.link?`Use the source link on this page to open the original report from ${src}.`:`This item was published by ${config.siteName} without an external source link.`]]};
+}
+const readTime = p=>{const c=content(p);return Math.max(1,Math.round([...c.summary,...c.details,...c.points].join(' ').split(/\s+/).length/200))+' min read'};
+
+/* ---------- Images ---------- */
+const ART={politics:['#1d4ed8','🏛️'],business:['#8a6500','💱'],sports:['#0a7a2f','⚽'],entertainment:['#9d2bb5','🎤'],nollywood:['#7c2d92','🎬'],afrobeats:['#c2410c','🎶'],lagos:['#0e7490','🌉'],abuja:['#475569','🏙️'],tech:['#4338ca','💻'],breaking:['#c4161c','📰'],opinion:['#3f3f46','💬']};
+function fallbackImg(cat){
+  const [c,e]=ART[cat]||ART.breaking;
+  return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="${c}"/><circle cx="540" cy="40" r="170" fill="#fff" opacity=".08"/><circle cx="80" cy="360" r="150" fill="#000" opacity=".12"/><text x="320" y="190" font-size="96" text-anchor="middle">${e}</text><text x="320" y="280" font-family="Georgia,serif" font-size="30" fill="#fff" text-anchor="middle">${CATS[cat]||'News'}</text></svg>`);
+}
+const imgOf = p=>safeUrl(p.image) || (p.videoId?`https://i.ytimg.com/vi/${p.videoId}/hqdefault.jpg`:'') || safeUrl(config.images[p.cat]) || fallbackImg(p.cat);
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.dataset.cat&&!i.src.startsWith('data:'))i.src=fallbackImg(i.dataset.cat)},true);
+
+function demoPosts(){
+  return DEMO.map((d,i)=>seo({id:'demo'+i,demo:true,cat:d[0],title:d[1],paras:d[2],points:d[3],source:d[4],link:d[5],author:'NaijaNews Desk',date:Date.now()-(i+1)*47*60000}));
+}
+const allPosts = ()=>posts.length?posts:demoPosts();
+
+/* ---------- Feeds ---------- */
+async function getText(url){
+  const c=new AbortController(), t=setTimeout(()=>c.abort(),15000);
+  try{const r=await fetch(url,{signal:c.signal,cache:'no-store'});if(!r.ok)throw new Error(r.status);return await r.text()}
+  finally{clearTimeout(t)}
+}
+function parseFeed(xml,key){
+  const doc=new DOMParser().parseFromString(xml,'text/xml');
+  const items=[...doc.getElementsByTagName('item'),...doc.getElementsByTagName('entry')];
+  return items.map(it=>{
+    const tag=n=>it.getElementsByTagName(n)[0], txt=n=>(tag(n)?.textContent||'').trim();
+    let title=txt('title'), source=SOURCES[key].name;
+    if(key==='google'){
+      const s=txt('source');
+      if(s){source=s;if(title.endsWith(' - '+s))title=title.slice(0,-(s.length+3))}
+    }
+    const link=safeUrl(txt('link')||tag('link')?.getAttribute('href'));
+    const html=txt('content:encoded')+txt('description');
+    let image='';
+    for(const n of ['media:content','media:thumbnail','enclosure']){
+      const el=tag(n), u=el?.getAttribute('url'), type=el?.getAttribute('type')||'';
+      if(u&&(!type||type.startsWith('image'))){image=u;break}
+    }
+    if(!image&&key!=='google') image=new DOMParser().parseFromString(html,'text/html').querySelector('img')?.getAttribute('src')||'';
+    const date=Date.parse(txt('pubDate')||txt('published')||txt('updated')||txt('dc:date'))||Date.now();
+    return {title,link,source,image:safeUrl(image).replace(/^http:/,'https:'),date:Math.min(date,Date.now())};
+  }).filter(i=>i.title&&i.link);
+}
+async function fetchSource(key){
+  const tries=[];
+  if(location.protocol.startsWith('http')) tries.push('/feeds/'+key);
+  SOURCES[key].urls.forEach(u=>tries.push('https://api.allorigins.win/raw?url='+encodeURIComponent(u)));
+  for(const u of tries){
+    try{const items=parseFeed(await getText(u),key);if(items.length)return items}catch(e){}
+  }
+  throw new Error(SOURCES[key].name+' unavailable');
+}
+
+let fetching=null;
+function fetchNews(){
+  if(fetching) return fetching;
+  fetching=(async()=>{
+    const keys=config.sources.filter(k=>SOURCES[k]);
+    const results=await Promise.allSettled(keys.map(fetchSource));
+    const failed=keys.filter((k,i)=>results[i].status==='rejected').map(k=>SOURCES[k].name);
+    const kw=new RegExp(config.keywords.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')||'(?!)','i');
+    const lists=results.map(r=>r.status==='fulfilled'?r.value.sort((a,b)=>(kw.test(b.title)-kw.test(a.title))||b.date-a.date):[]);
+    const seen=new Set(posts.map(p=>normTitle(p.title))), gone=new Set(deleted);
+    let added=0;
+    for(let i=0;added<config.maxPerFetch&&lists.some(l=>i<l.length);i++){      // take turns between sources
+      for(const l of lists){
+        const it=l[i]; if(!it||added>=config.maxPerFetch) continue;
+        const n=normTitle(it.title), id='rss'+hash(n);
+        if(!n||seen.has(n)||gone.has(id)) continue;
+        seen.add(n);
+        posts.push(seo({id,title:it.title,cat:categorize(it.title),source:it.source,link:it.link,image:config.publisherImages?it.image:'',date:it.date,author:`${it.source} via ${config.siteName}`}));
+        added++;
+      }
+    }
+    const ok=keys.length-failed.length;
+    if(ok) store.set('lastFetch',Date.now());
+    store.set('lastTry',Date.now());
+    save();
+    return {added,ok,failed};
+  })().finally(()=>fetching=null);
+  return fetching;
+}
+
+/* Published content committed to GitHub: visible to every visitor */
+async function loadPublished(){
+  try{
+    const d=JSON.parse(await getText('/content.json'));
+    Object.assign(config,d.config||{},store.get('config',{}));
+    deleted=[...new Set([...deleted,...(d.deleted||[])])];
+    posts=posts.filter(p=>!deleted.includes(p.id));
+    for(const p of d.posts||[]){
+      if(deleted.includes(p.id)) continue;
+      const i=posts.findIndex(x=>x.id===p.id);
+      if(i<0) posts.push(p); else if((p.edited||0)>=(posts[i].edited||0)) posts[i]=p;
+    }
+    save();
+  }catch(e){}
+}
+</script>
+<script>
+/* Pages, routing and interface */
+const app=$('#app');
+const NAV=['breaking','politics','entertainment','sports','business','lagos','abuja','tech','nollywood','afrobeats'];
+const inCat=(p,c)=>p.cat===c||(c==='entertainment'&&(p.cat==='nollywood'||p.cat==='afrobeats'))||(c==='breaking'&&p.breaking);
+const byDate=()=>[...allPosts()].sort((a,b)=>b.date-a.date);
+const vc=p=>views[p.id]?.n||0;
+const trending=()=>byDate().sort((a,b)=>vc(b)-vc(a)||b.date-a.date);
+const link=p=>'#/post/'+encodeURIComponent(p.slug);
+
+function card(p){
+  return `<a class="card" href="${link(p)}">
+  <img class="thumb" loading="lazy" referrerpolicy="no-referrer" data-cat="${p.cat}" src="${esc(imgOf(p))}" alt="${esc(p.title)}">
+  <div class="body"><span class="badge c-${p.cat}">${p.demo?'Explainer':CATS[p.cat]}</span>
+  <h3>${p.videoId?'▶ ':''}${esc(p.title)}</h3>
+  <div class="meta">${esc(p.author)} · ${timeAgo(p.date)} · ${readTime(p)} · ${fmtViews(vc(p))}</div></div></a>`;
+}
+const grid=(list,cls='',empty='No stories here yet. Tap Auto-Refresh to check again.')=>`<div class="grid ${cls}">${list.length?list.map(card).join(''):`<div class="empty">${empty}</div>`}</div>`;
+const sec=(t,href)=>`<div class="sec"><h2>${t}</h2>${href?`<a href="${href}">See all →</a>`:''}</div>`;
+const trendList=()=>`<ol class="trend">${trending().slice(0,5).map(p=>`<li><a href="${link(p)}">${esc(p.title)}</a></li>`).join('')}</ol>`;
+
+function sidebar(){
+  const naira=v=>v?'₦'+Number(v).toLocaleString('en-NG',{maximumFractionDigits:2}):'—';
+  const r=store.get('rate',{}), manual=config.officialRate;
+  return `<aside>
+  <div class="box"><h3>💵 Dollar to Naira</h3>
+    <div class="rate"><span>${manual?'CBN':'Official (reference)'}</span><b>${naira(manual||r.v)}</b></div>
+    <div class="rate"><span>Black Market</span><b>${naira(config.blackRate)}</b></div>
+    <p class="note">${r.date&&!manual?'Official rate updated '+esc(r.date)+'. ':''}${config.blackRate?'Black market rate entered '+esc(config.blackDate)+'.':'Black market rate not entered yet.'} Confirm before you exchange. <a href="https://www.exchangerate-api.com" rel="noopener" target="_blank">Rates By Exchange Rate API</a></p></div>
+  <div class="box"><h3>🔎 Trending Searches</h3><div class="pills">${config.keywords.map(k=>`<a class="pill" href="#/search/${encodeURIComponent(k)}">${esc(k)}</a>`).join('')}</div></div>
+  <div data-ad="side">Advertisement</div></aside>`;
+}
+
+function home(){
+  const all=byDate(), used=new Set();
+  const pinned=all.filter(p=>p.pinned), lead=[...pinned,...all.filter(p=>!p.pinned&&p.cat!=='opinion')];
+  const big=lead[0]; used.add(big?.id);
+  const side=trending().filter(p=>!used.has(p.id)&&p.cat!=='opinion').slice(0,4);
+  const of=(c,n=3)=>all.filter(p=>inCat(p,c)).slice(0,n);
+  const vids=all.filter(p=>p.videoId).slice(0,3);
+  return `${posts.length?'':'<p class="note">Showing starter explainers. Live headlines appear here as soon as a news feed responds.</p>'}
+  <section class="hero">${big?`<div class="big">${card(big)}</div>`:''}<div class="side">${side.map(card).join('')}</div></section>
+  <div class="layout"><div>
+    ${sec('Trending Now')}<div class="box">${trendList()}</div>
+    ${sec('Latest News','#/category/all')}${grid(all.slice(0,8))}
+    <div data-ad="in">Advertisement</div>
+    ${sec('Politics','#/category/politics')}${grid(of('politics',4))}
+    ${sec('Entertainment','#/category/entertainment')}
+    <h3>Nollywood</h3>${grid(of('nollywood',2))}<h3 style="margin-top:14px">Afrobeats</h3>${grid(of('afrobeats',2))}
+    ${sec('Sports: Super Eagles & Premier League','#/category/sports')}${grid(of('sports',4))}
+    ${sec('Business','#/category/business')}${grid(of('business',4))}
+    ${sec('Video News')}${grid(vids,'','No videos yet. Add a YouTube API key in Admin, or publish a video post.')}
+    ${sec('Opinion','#/category/opinion')}${grid(of('opinion',2),'','No opinion pieces yet.')}
+  </div>${sidebar()}</div>`;
+}
+
+function listing(cat,term){
+  const all=byDate();
+  let list=cat==='all'?all:all.filter(p=>inCat(p,cat));
+  if(term) list=matches(term);
+  const title=term?`Search: ${esc(term)}`:cat==='all'?'Latest News':CATS[cat];
+  const pills=['all',...NAV,'opinion'].map(c=>`<a class="pill ${c===cat&&!term?'on':''}" href="#/category/${c}">${c==='all'?'All':CATS[c]}</a>`).join('');
+  return `<div class="pills">${pills}</div>${sec(title)}<div class="layout"><div>${grid(list.slice(0,60),'',term?'Nothing matched that search.':undefined)}</div>${sidebar()}</div>`;
+}
+function matches(term){
+  const words=term.toLowerCase().split(/\s+/).filter(Boolean);
+  return byDate().filter(p=>{const h=(p.title+' '+(p.tags||[]).join(' ')+' '+(p.source||'')+' '+(p.summary||'')).toLowerCase();return words.every(w=>h.includes(w))});
+}
+
+function addView(p){
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Lagos'});
+  const v=views[p.id]||{n:0}; v.n++; views[p.id]=v; store.set('views',views);
+  const d=store.get('daily',{}); store.set('daily',{date:today,n:(d.date===today?d.n:0)+1});
+}
+
+let lastViewed='';
+function postPage(slug){
+  const all=byDate(), i=all.findIndex(p=>p.slug===slug), p=all[i];
+  if(!p) return `<div class="empty">This story is no longer in this browser’s news list. <a href="#/"><b>Go to the homepage →</b></a></div>`;
+  if(lastViewed!==p.id){addView(p);lastViewed=p.id}
+  const c=content(p), url=location.origin+location.pathname+link(p), u=encodeURIComponent(url), t=encodeURIComponent(p.title);
+  const paras=a=>a.map(x=>`<p>${esc(x)}</p>`).join('');
+  const related=all.filter(x=>x.cat===p.cat&&x.id!==p.id).slice(0,3);
+  const hot=trending().filter(x=>x.id!==p.id&&!related.includes(x)).slice(0,3);
+  const comments=store.get('comments',{})[p.id]||[];
+  return `<div class="layout"><article class="article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a> › <a href="#/category/${p.cat}">${CATS[p.cat]}</a> › ${esc(p.title.slice(0,40))}…</nav>
+  <h1>${esc(p.title)}</h1><span class="badge c-${p.cat}">${p.demo?'Explainer':CATS[p.cat]}</span>
+  <div class="meta">By ${esc(p.author)} · ${fmtDate(p.date)} · ${timeAgo(p.date)} · ${readTime(p)} · ${fmtViews(vc(p))}</div>
+  ${p.videoId?`<iframe src="https://www.youtube-nocookie.com/embed/${esc(p.videoId)}" title="${esc(p.title)}" allowfullscreen loading="lazy"></iframe>`
+   :`<img class="feature" data-cat="${p.cat}" referrerpolicy="no-referrer" src="${esc(imgOf(p))}" alt="${esc(p.title)}">`}
+  <h2>Summary</h2>${paras(c.summary)}
+  <div data-ad="in">Advertisement</div>
+  <h2>Full Details</h2>${paras(c.details)}
+  <h2>Key Points</h2><ul>${c.points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+  <div class="source">Source: <b>${esc(p.source||config.siteName)}</b>${safeUrl(p.link)?` — <a href="${esc(p.link)}" target="_blank" rel="noopener nofollow">Read the original →</a>`:''}</div>
+  <h2>Frequently Asked Questions</h2>${c.faqs.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}
+  <div class="share">
+    <a class="btn sm" target="_blank" rel="noopener" href="https://wa.me/?text=${t}%20${u}">WhatsApp</a>
+    <a class="btn sm" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${t}&url=${u}">X</a>
+    <a class="btn sm" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a>
+    <a class="btn sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=${u}&text=${t}">Telegram</a>
+    <button class="btn sm gold" id="copy" data-url="${esc(url)}">Copy Link</button></div>
+  <div class="prevnext">${all[i-1]?`<a href="${link(all[i-1])}">← Previous: ${esc(all[i-1].title)}</a>`:'<span></span>'}${all[i+1]?`<a href="${link(all[i+1])}">Next: ${esc(all[i+1].title)} →</a>`:''}</div>
+  <h2>Comments (${comments.length})</h2>
+  <p class="note">Comments are saved on this device only.</p>
+  ${comments.map(m=>`<div class="comment"><b>${esc(m.name)}</b> <span class="meta">${timeAgo(m.at)}</span><div>${esc(m.text)}</div></div>`).join('')}
+  <form class="form" id="commentForm" data-id="${esc(p.id)}"><input name="name" placeholder="Your name" required maxlength="50"><textarea name="text" rows="3" placeholder="Your comment" required maxlength="1000"></textarea><button class="btn">Post comment</button></form>
+  ${sec('Related Stories')}${grid(related,'','No related stories yet.')}
+  ${sec('Trending')}${grid(hot)}
+  </article>${sidebar()}</div>`;
+}
+
+const PAGES={
+ about:['About Us',()=>`<p>${esc(config.siteName)} gathers Nigerian headlines from public news feeds, sorts them by topic and links readers to the original publishers.</p><p>Briefs on headline pages are produced automatically from a template. They are not independently verified reporting.</p>`],
+ contact:['Contact',()=>`<p>Send us corrections, takedown requests or story tips.${config.contactEmail?` Email <a href="mailto:${esc(config.contactEmail)}"><b>${esc(config.contactEmail)}</b></a> or use the form.`:''}</p>${netForm()}`],
+ advertise:['Advertise With Us',()=>`<p>We offer top banner, in-article and sidebar placements, plus clearly labelled sponsored posts. Tell us about your brand, budget and dates.</p>${netForm()}`],
+ privacy:['Privacy Policy',()=>`<p>This site stores preferences, view counts, comments and saved news in your browser’s local storage. You can clear it at any time in your browser settings.</p><p>If you subscribe or send a form, the details you type are sent to our hosting provider, Netlify, so we can reply.</p><p>Weather, exchange rates, news feeds, images and embedded YouTube videos come from third parties, which may receive your IP address. If advertising or analytics is enabled, providers such as Google may use cookies to measure visits and show ads. You can manage ad personalisation in your Google account settings.</p>`],
+ terms:['Terms of Use',()=>`<p>Headlines and images belong to their respective publishers. Briefs are provided for general information only, may contain errors and should be confirmed at the source.</p><p>Exchange rates are for reference, not financial advice. Comments must be lawful and respectful. To request removal of content, use the contact page.</p>`],
+ sitemap:['Sitemap',()=>`<h2>Sections</h2><ul>${['all',...NAV,'opinion'].map(c=>`<li><a href="#/category/${c}">${c==='all'?'Latest':CATS[c]}</a></li>`).join('')}</ul><h2>Stories</h2><ul>${byDate().slice(0,100).map(p=>`<li><a href="${link(p)}">${esc(p.title)}</a></li>`).join('')}</ul>`]
+};
+const netForm=()=>`<form class="form" id="contactForm"><input name="name" placeholder="Name" required><input name="email" type="email" placeholder="Email" required><textarea name="message" rows="5" placeholder="Message" required></textarea><button class="btn">Send</button></form>`;
+
+/* ---------- SEO ---------- */
+function meta(sel,val){
+  let el=$(sel);
+  if(!el){el=document.createElement('meta');const m=sel.match(/\[(\w+)="([^"]+)"\]/);el.setAttribute(m[1],m[2]);document.head.appendChild(el)}
+  el.setAttribute('content',val);
+}
+function applySEO(route,arg){
+  const base=(config.siteUrl||location.origin).replace(/\/$/,'');
+  let title=`${config.siteName} - Nigeria's #1 Automated News Platform`, desc=config.description, url=base+'/', image=base+'/og.png';
+  const graph=[{'@type':'WebSite',name:config.siteName,url:base+'/',potentialAction:{'@type':'SearchAction',target:base+'/#/search/{q}','query-input':'required name=q'}}];
+  const article=p=>({'@type':'NewsArticle',headline:p.title.slice(0,110),datePublished:new Date(p.date).toISOString(),dateModified:new Date(p.edited||p.date).toISOString(),image:[imgOf(p).startsWith('data:')?image:imgOf(p)],author:{'@type':'Organization',name:config.siteName},publisher:{'@type':'Organization',name:config.siteName},mainEntityOfPage:base+'/'+link(p)});
+  const p=route==='post'&&byDate().find(x=>x.slug===arg);
+  if(p){
+    title=p.seoTitle;desc=p.meta;url=base+'/'+link(p);if(!imgOf(p).startsWith('data:'))image=imgOf(p);
+    const c=content(p);
+    if(!p.demo)graph.push(article(p));
+    graph.push({'@type':'FAQPage',mainEntity:c.faqs.map(f=>({'@type':'Question',name:f[0],acceptedAnswer:{'@type':'Answer',text:f[1]}}))},
+      {'@type':'BreadcrumbList',itemListElement:[['Home',base+'/'],[CATS[p.cat],base+'/#/category/'+p.cat],[p.title,url]].map((b,i)=>({'@type':'ListItem',position:i+1,name:b[0],item:b[1]}))});
+  }else{
+    if(route==='category'&&CATS[arg])title=`${CATS[arg]} News | ${config.siteName}`;
+    if(route==='page'&&PAGES[arg])title=`${PAGES[arg][0]} | ${config.siteName}`;
+    posts.slice(0,5).forEach(x=>graph.push(article(x)));
+  }
+  document.title=title;
+  meta('meta[name="description"]',desc);
+  meta('meta[property="og:title"]',title);meta('meta[property="og:description"]',desc);meta('meta[property="og:url"]',url);meta('meta[property="og:image"]',image);
+  meta('meta[name="keywords"]',p?p.tags.join(', '):'Nigeria news, Naija news, '+config.keywords.join(', '));
+  if(config.gsc)meta('meta[name="google-site-verification"]',config.gsc);
+  $('link[rel="canonical"]').href=url;
+  $('#ld').textContent=JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c');
+}
+
+function fillAds(){
+  if(!config.adCode)return;
+  $$('[data-ad]:not([data-filled])').forEach(slot=>{
+    slot.dataset.filled=1;slot.innerHTML=config.adCode;
+    $$('script',slot).forEach(o=>{const s=document.createElement('script');[...o.attributes].forEach(a=>s.setAttribute(a.name,a.value));s.textContent=o.textContent;o.replaceWith(s)});
+  });
+}
+
+/* ---------- Router ---------- */
+let currentHash=null;
+function render(){
+  const [route='',raw='']=location.hash.replace(/^#\/?/,'').split('/');
+  let arg='';try{arg=decodeURIComponent(raw)}catch(e){}
+  const moved=currentHash!==location.hash; currentHash=location.hash;
+  if(route!=='post')lastViewed='';
+  if(route==='admin') app.innerHTML=adminPage();
+  else if(route==='post') app.innerHTML=postPage(arg);
+  else if(route==='category') app.innerHTML=listing(CATS[arg]?arg:'all');
+  else if(route==='search') app.innerHTML=listing('all',arg);
+  else if(route==='page'&&PAGES[arg]) app.innerHTML=`<div class="article">${sec(PAGES[arg][0])}${PAGES[arg][1]()}</div>`;
+  else app.innerHTML=home();
+  const active=route==='category'?arg:route===''?'home':'';
+  $('#nav').innerHTML=['home',...NAV].map(c=>`<a class="${c===active?'on':''}" href="${c==='home'?'#/':'#/category/'+c}">${c==='home'?'Home':c==='breaking'?'Breaking':CATS[c]}</a>`).join('');
+  $$('.sitename').forEach(e=>e.textContent=config.siteName);
+  $('#social').innerHTML=Object.entries(config.social).map(([n,u])=>`<a href="${esc(safeUrl(u)||'#/page/contact')}" ${safeUrl(u)?'target="_blank" rel="noopener"':''}>${n}</a>`).join('');
+  applySEO(route,arg);fillAds();progress();
+  if(moved){scrollTo(0,0);$('#suggest').innerHTML=''}
+}
+function ticker(){
+  $('#tickLabel').textContent=byDate().some(p=>p.breaking)?'BREAKING':'LATEST';
+  const list=byDate(), hot=[...list.filter(p=>p.breaking),...list.filter(p=>!p.breaking)].slice(0,10);
+  const el=$('#ticker'), html=hot.map(p=>`<a href="${link(p)}">${esc(p.title)}</a>`).join('');
+  if(el.dataset.h!==html){el.innerHTML=html;el.dataset.h=html;el.style.animationDuration=Math.max(30,el.textContent.length/7)+'s'}
+}
+function status(){
+  const t=store.get('lastFetch');
+  $('#updated').textContent=fetching?'Fetching news…':t?'Last Updated: '+timeAgo(t):'Live feeds not reached yet';
+}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(t.timer);t.timer=setTimeout(()=>t.classList.remove('show'),3500)}
+function breakingPopup(){
+  const p=byDate().find(x=>x.breaking);
+  let seen;try{seen=sessionStorage.getItem('nn_popup')}catch(e){}
+  if(!p||seen||location.hash.startsWith('#/admin'))return;
+  try{sessionStorage.setItem('nn_popup','1')}catch(e){}
+  const el=$('#popup');el.hidden=false;
+  el.innerHTML=`<b class="badge c-breaking">Breaking</b><p><a href="${link(p)}"><b>${esc(p.title)}</b></a></p><button class="btn sm" id="closePop">Close</button>`;
+}
+function refreshUI(){
+  ticker();status();
+  const typing=['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
+  if(!location.hash.startsWith('#/admin')&&!typing&&!(location.hash.startsWith('#/post/')&&$('.article h1')))render();
+}
+async function runFetch(manual){
+  const p=fetchNews();status();
+  const r=await p;
+  refreshUI();breakingPopup();
+  if(manual) toast(r.ok?`${r.added} new posts added${r.failed.length?' (unavailable: '+r.failed.join(', ')+')':''}`:'News feeds could not be reached. Showing saved stories.');
+  return r;
+}
+function autoTick(){
+  status();
+  if(config.auto&&!document.hidden&&Date.now()-store.get('lastTry',0)>config.interval*60000) runFetch();
+}
+
+/* ---------- Widgets ---------- */
+async function weather(){
+  try{
+    const d=JSON.parse(await getText('https://api.open-meteo.com/v1/forecast?latitude=6.5244&longitude=3.3792&current=temperature_2m,weather_code'));
+    const c=d.current.weather_code, e=c===0?'☀️':c<4?'⛅':c<50?'🌫️':c<95?'🌧️':'⛈️';
+    $('#weather').textContent=`Lagos ${e} ${Math.round(d.current.temperature_2m)}°C`;
+  }catch(e){$('#weather').textContent='Lagos weather unavailable'}
+}
+async function rates(){
+  const r=store.get('rate',{}), today=new Date().toDateString();
+  if(r.day===today)return;
+  try{
+    const d=JSON.parse(await getText('https://open.er-api.com/v6/latest/USD'));
+    if(d.rates?.NGN){store.set('rate',{v:d.rates.NGN,day:today,date:fmtDate(d.time_last_update_unix*1000)});refreshUI()}
+  }catch(e){}
+}
+function progress(){
+  const h=document.documentElement.scrollHeight-innerHeight;
+  $('#progress').style.width=location.hash.startsWith('#/post/')&&h>0?Math.min(100,scrollY/h*100)+'%':'0';
+}
+
+/* ---------- Events ---------- */
+addEventListener('hashchange',render);
+addEventListener('scroll',progress,{passive:true});
+$('#searchBtn').onclick=()=>{const b=$('#searchBox');b.hidden=!b.hidden;if(!b.hidden)$('#q').focus()};
+$('#q').oninput=e=>{
+  const t=e.target.value.trim();
+  $('#suggest').innerHTML=t.length<2?'':matches(t).slice(0,6).map(p=>`<a href="${link(p)}">${esc(p.title)}</a>`).join('')+`<a href="#/search/${encodeURIComponent(t)}"><b>Search all for “${esc(t)}”</b></a>`;
+};
+$('#q').onkeydown=e=>{const t=e.target.value.trim();if(e.key==='Enter'&&t){location.hash='#/search/'+encodeURIComponent(t);$('#suggest').innerHTML=''}};
+const setTheme=d=>{document.body.classList.toggle('dark',d);$('#themeBtn').textContent=d?'☀️':'🌙'};
+$('#themeBtn').onclick=()=>{const d=!document.body.classList.contains('dark');setTheme(d);store.set('dark',d)};
+$('#refreshBtn').onclick=()=>runFetch(true);
+document.addEventListener('click',async e=>{
+  if(e.target.id==='closePop'||e.target.closest('#popup a'))$('#popup').hidden=true;
+  if(e.target.id==='copy'){
+    const url=e.target.dataset.url;
+    try{await navigator.clipboard.writeText(url);toast('Link copied')}
+    catch(err){prompt('Copy this link:',url)}
+  }
+});
+const postNetlify=data=>fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()}).then(r=>r.ok).catch(()=>false);
+document.addEventListener('submit',async e=>{
+  const f=e.target;
+  if(f.id==='newsletter'){
+    e.preventDefault();
+    const email=f.email.value.trim().toLowerCase(), list=store.get('newsletter',[]);
+    if(!list.includes(email))store.set('newsletter',[...list,email]);
+    postNetlify({'form-name':'newsletter',email});
+    f.reset();$('#nlMsg').textContent='Thanks for subscribing';
+  }
+  if(f.id==='contactForm'){
+    e.preventDefault();
+    const ok=await postNetlify({'form-name':'contact',...Object.fromEntries(new FormData(f))});
+    if(ok){f.reset();toast('Message sent')}else toast('Message not sent. Please try again later.');
+  }
+  if(f.id==='commentForm'){
+    e.preventDefault();
+    const all=store.get('comments',{}), id=f.dataset.id;
+    (all[id]=all[id]||[]).push({name:f.elements.name.value.trim(),text:f.elements.text.value.trim(),at:Date.now()});
+    store.set('comments',all);render();
+  }
+});
+
+/* ---------- Start ---------- */
+addEventListener('DOMContentLoaded',async()=>{
+  setTheme(store.get('dark',false));
+  $('#year').textContent=new Date().getFullYear();
+  $('#today').textContent=new Date().toLocaleDateString('en-NG',{timeZone:'Africa/Lagos',weekday:'short',day:'numeric',month:'short',year:'numeric'});
+  render();ticker();status();
+  await loadPublished();
+  if(config.gaId&&/^G-[A-Z0-9]+$/.test(config.gaId)){
+    const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+config.gaId;document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',config.gaId);
+  }
+  refreshUI();breakingPopup();weather();rates();autoTick();
+  setInterval(()=>{autoTick();rates()},60000);
+});
+</script>
+<script>
+/* Admin panel (#/admin). Everything here is saved in THIS browser; use "Publish to everyone" to share it. */
+let tab='auto', editing=null;
+const DEFAULT_PASS='admin123';
+async function sha(s){
+  if(!crypto.subtle) return 'h'+hash('nn:'+s);
+  const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('nn:'+s));
+  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+}
+const authed=()=>{try{return sessionStorage.getItem('nn_admin')==='1'}catch(e){return window.nnAdmin}};
+const setAuth=v=>{window.nnAdmin=v;try{v?sessionStorage.setItem('nn_admin','1'):sessionStorage.removeItem('nn_admin')}catch(e){}};
+const field=(label,name,val='',type='text',extra='')=>`<label>${label}<input name="${name}" type="${type}" value="${esc(val)}" ${extra}></label>`;
+const area=(label,name,val='',rows=4)=>`<label>${label}<textarea name="${name}" rows="${rows}">${esc(val)}</textarea></label>`;
+const check=(label,name,on,value='on')=>`<label class="check"><input type="checkbox" name="${name}" value="${value}" ${on?'checked':''}> ${label}</label>`;
+
+function adminPage(){
+  if(!authed()) return `<div class="box" style="max-width:380px;margin:30px auto"><h2>Admin Login</h2><form class="form" id="loginForm">${field('Password','pass','','password','required')}<button class="btn">Log in</button></form></div>`;
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Lagos'}), d=store.get('daily',{});
+  const top=config.keywords.map(k=>[k,posts.filter(p=>p.title.toLowerCase().includes(k.toLowerCase())).length]).sort((a,b)=>b[1]-a[1])[0];
+  const tabs={auto:'Auto Settings',manual:editing?'Edit Post':'Manual Post',youtube:'YouTube News',all:'All Posts',seo:'SEO Settings',publish:'Publish & Security'};
+  return `${sec('Admin Dashboard')}
+  <div class="stats"><div>Total Posts<b>${posts.length}</b></div><div>Views Today (this device)<b>${d.date===today?d.n:0}</b></div><div>Trending Keyword<b>${top&&top[1]?esc(top[0]):'—'}</b></div><div>Auto Status<b>${config.auto?'ON':'OFF'}</b></div></div>
+  <div class="row"><button class="btn" data-act="fetch">Fetch News Now</button><button class="btn gold" data-act="regen">Regenerate SEO for All Old Posts</button><button class="btn red sm" data-act="logout">Log out</button></div>
+  <div class="pills">${Object.entries(tabs).map(([k,v])=>`<button class="pill ${k===tab?'on':''}" data-tab="${k}">${v}</button>`).join('')}</div>
+  ${TABS[tab]()}`;
+}
+
+const TABS={
+ auto:()=>`<form class="form box" id="autoForm">
+   ${check('Auto Fetch ON','auto',config.auto)}
+   <label>Fetch Interval<select name="interval">${[[15,'15 minutes'],[30,'30 minutes'],[60,'1 hour']].map(([v,l])=>`<option value="${v}" ${config.interval==v?'selected':''}>${l}</option>`).join('')}</select></label>
+   <b>Sources</b>${Object.entries(SOURCES).map(([k,s])=>check(s.name,'sources',config.sources.includes(k),k)).join('')}
+   ${check('Use publisher images from feeds','publisherImages',config.publisherImages)}
+   ${field('Keywords to track (comma separated)','keywords',config.keywords.join(', '))}
+   ${field('Max posts per fetch','maxPerFetch',config.maxPerFetch,'number','min="1" max="100"')}
+   ${field('CBN rate ₦ (blank = automatic reference rate)','officialRate',config.officialRate,'number','step="0.01"')}
+   ${field('Black market rate ₦ (enter daily)','blackRate',config.blackRate,'number','step="0.01"')}
+   <button class="btn">Save settings</button></form>`,
+ manual:()=>{const p=editing&&posts.find(x=>x.id===editing)||{};return `<form class="form box" id="manualForm">
+   ${field('Title','title',p.title,'text','required')}
+   <label>Category<select name="cat">${Object.entries(CATS).map(([k,v])=>`<option value="${k}" ${p.cat===k?'selected':''}>${v}</option>`).join('')}</select></label>
+   ${field('Author','author',p.author||config.siteName+' Desk')}
+   ${field('Image URL','image',p.image,'url')}
+   ${field('YouTube video ID or link','videoId',p.videoId)}
+   ${area('Summary (your own words; blank = automatic brief)','summary',p.summary,6)}
+   ${area('Full details (optional)','body',p.body,8)}
+   ${field('Source name','source',p.source)}
+   ${field('Source link','link',p.link,'url')}
+   ${check('Mark as Breaking','breaking',p.breaking)}${check('Pin to Homepage','pinned',p.pinned)}
+   <div class="row"><button class="btn">${p.id?'Save changes':'Publish'}</button>${p.id?'<button type="button" class="btn red" data-act="cancel">Cancel</button>':''}</div></form>`},
+ youtube:()=>`<form class="form box" id="ytForm">
+   ${field('YouTube Data API key (stays in this browser)','key',store.get('ytkey',''),'password','required')}
+   ${field('Search','q','Nigeria news today','text','required')}
+   <button class="btn">Generate video posts</button>
+   <p class="note">Create the key in Google Cloud Console with “YouTube Data API v3” enabled, and restrict it to your website address.</p></form>`,
+ all:()=>`<input id="filter" placeholder="Filter posts…" style="margin-bottom:10px"><div class="list">${posts.length?posts.map(p=>`<div class="box" data-title="${esc(p.title.toLowerCase())}">
+   <div style="flex:1 1 300px"><a href="${link(p)}"><b>${p.pinned?'📌 ':''}${p.breaking?'🚨 ':''}${esc(p.title)}</b></a><div class="meta">${CATS[p.cat]} · ${esc(p.source||'')} · ${timeAgo(p.date)}</div></div>
+   <div class="row">${[['edit','Edit'],['pin',p.pinned?'Unpin':'Pin'],['break',p.breaking?'Unmark':'Breaking'],['del','Delete']].map(([a,l])=>`<button class="btn sm ${a==='del'?'red':''}" data-act="${a}" data-id="${esc(p.id)}">${l}</button>`).join('')}</div></div>`).join(''):'<div class="empty">No saved posts yet. Press “Fetch News Now”.</div>'}</div>`,
+ seo:()=>`<form class="form box" id="seoForm">
+   ${field('Site Name','siteName',config.siteName,'text','required')}
+   ${field('Site URL (https://…)','siteUrl',config.siteUrl,'url')}
+   ${area('Meta Description','description',config.description,3)}
+   ${field('Google Analytics ID (G-XXXXXXX)','gaId',config.gaId)}
+   ${field('Search Console verification code','gsc',config.gsc)}
+   ${area('AdSense / ad code (fills every ad slot)','adCode',config.adCode,5)}
+   ${field('Contact email','contactEmail',config.contactEmail,'email')}
+   ${Object.entries(config.social).map(([n,u])=>field(n+' link','social_'+n,u,'url')).join('')}
+   <b>Fallback photos (optional, paste Unsplash image links)</b>
+   ${['politics','sports','entertainment','business','lagos','abuja','tech','breaking'].map(c=>field(CATS[c],'img_'+c,config.images[c],'url')).join('')}
+   <button class="btn">Save SEO settings</button>
+   <div class="row"><button type="button" class="btn gold" data-act="sitemap">Download sitemap.xml</button><button type="button" class="btn gold" data-act="robots">Download robots.txt</button></div></form>`,
+ publish:()=>`<div class="box"><h3>Publish to everyone</h3><p>Manual posts, edits, pins and settings are saved only in this browser. Download <b>content.json</b>, replace the file in your GitHub repo and commit. Netlify redeploys and all visitors see them. API keys and your password are not included.</p>
+   <div class="row" style="margin-top:10px"><button class="btn" data-act="export">Download content.json</button><button class="btn gold" data-act="emails">Download newsletter emails (this device)</button></div></div>
+   <form class="form box" id="passForm"><h3>Change password</h3>${field('New password (8+ characters)','pass','','password','required minlength="8"')}<button class="btn">Change password</button><p class="note">This only locks the panel in this browser. It is not server security.</p></form>`
+};
+
+function download(name,text,type='application/json'){
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function persistConfig(changes){
+  Object.assign(config,changes);
+  const saved=Object.assign(store.get('config',{}),changes);
+  toast(store.set('config',saved)?'Saved':'Could not save: browser storage is full or blocked');
+}
+
+document.addEventListener('click',async e=>{
+  if(!location.hash.startsWith('#/admin'))return;
+  const t=e.target.closest('[data-tab],[data-act]'); if(!t)return;
+  if(t.dataset.tab){tab=t.dataset.tab;editing=null;return render()}
+  const act=t.dataset.act, p=posts.find(x=>x.id===t.dataset.id), base=(config.siteUrl||location.origin).replace(/\/$/,'');
+  if(act==='logout'){setAuth(false);return render()}
+  if(!authed())return;
+  if(act==='fetch'){t.textContent='Fetching…';await runFetch(true);return render()}
+  if(act==='regen'){posts.forEach(x=>seo(x));save();return toast(`SEO regenerated for ${posts.length} posts`)}
+  if(act==='cancel'){editing=null;tab='all'}
+  if(act==='edit'&&p){editing=p.id;tab='manual'}
+  if(act==='pin'&&p){p.pinned=!p.pinned;p.edited=Date.now();save()}
+  if(act==='break'&&p){p.breaking=!p.breaking;p.edited=Date.now();save()}
+  if(act==='del'&&p){if(!confirm('Delete this post?'))return;deleted.push(p.id);posts=posts.filter(x=>x!==p);save()}
+  if(act==='sitemap')return download('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${esc(base)}/</loc><lastmod>${new Date().toISOString().slice(0,10)}</lastmod><changefreq>hourly</changefreq></url>\n</urlset>\n`,'application/xml');
+  if(act==='robots')return download('robots.txt',`User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`,'text/plain');
+  if(act==='export')return download('content.json',JSON.stringify({posts:posts.filter(x=>x.manual||x.pinned||x.breaking||x.edited),deleted,config:store.get('config',{})},null,2));
+  if(act==='emails')return download('subscribers.csv','email\n'+store.get('newsletter',[]).join('\n'),'text/csv');
+  ticker();render();
+});
+
+document.addEventListener('input',e=>{
+  if(e.target.id==='filter')$$('.list .box').forEach(b=>b.hidden=!b.dataset.title.includes(e.target.value.toLowerCase()));
+});
+
+document.addEventListener('submit',async e=>{
+  const f=e.target, ids=['loginForm','autoForm','manualForm','ytForm','seoForm','passForm'];
+  if(!ids.includes(f.id))return;
+  e.preventDefault();
+  const fd=new FormData(f), v=n=>String(fd.get(n)||'').trim();
+  if(f.id==='loginForm'){
+    if(await sha(v('pass'))===(store.get('pass')||await sha(DEFAULT_PASS))){setAuth(true);return render()}
+    return toast('Wrong password');
+  }
+  if(!authed())return;
+  if(f.id==='autoForm'){
+    persistConfig({auto:fd.has('auto'),interval:+v('interval'),sources:fd.getAll('sources'),publisherImages:fd.has('publisherImages'),
+      keywords:v('keywords').split(',').map(s=>s.trim()).filter(Boolean),maxPerFetch:Math.min(100,Math.max(1,+v('maxPerFetch')||30)),
+      officialRate:v('officialRate'),blackRate:v('blackRate'),blackDate:v('blackRate')!==config.blackRate?fmtDate(Date.now()):config.blackDate});
+  }
+  if(f.id==='seoForm'){
+    const social={},images={};
+    Object.keys(config.social).forEach(n=>social[n]=v('social_'+n));
+    for(const [k,val] of fd) if(k.startsWith('img_')&&val) images[k.slice(4)]=val;
+    persistConfig({siteName:v('siteName'),siteUrl:v('siteUrl'),description:v('description'),gaId:v('gaId'),gsc:v('gsc'),adCode:v('adCode'),contactEmail:v('contactEmail'),social,images});
+  }
+  if(f.id==='passForm'){store.set('pass',await sha(v('pass')));toast('Password changed on this device')}
+  if(f.id==='manualForm'){
+    if(v('videoId')&&!videoIdOf(v('videoId')))return toast('That YouTube ID or link is not valid');
+    const old=editing&&posts.find(x=>x.id===editing);
+    const p=Object.assign(old||{id:'man'+Date.now().toString(36),date:Date.now(),manual:true},{
+      title:v('title'),cat:v('cat'),author:v('author'),image:v('image'),videoId:videoIdOf(v('videoId')),summary:v('summary'),body:v('body'),
+      source:v('source')||config.siteName,link:v('link'),breaking:fd.has('breaking'),pinned:fd.has('pinned'),manual:true,edited:Date.now()});
+    delete p.demo;seo(p);
+    if(!old)posts.push(p);
+    save();editing=null;tab='all';toast(old?'Post updated':'Post published on this device');ticker();
+  }
+  if(f.id==='ytForm'){
+    store.set('ytkey',v('key'));
+    try{
+      const r=await fetch('https://www.googleapis.com/youtube/v3/search?'+new URLSearchParams({part:'snippet',type:'video',order:'date',regionCode:'NG',maxResults:12,videoEmbeddable:'true',q:v('q'),key:v('key')}));
+      const d=await r.json();
+      if(!r.ok)throw new Error(d.error?.message||r.status);
+      const decode=s=>new DOMParser().parseFromString(s,'text/html').documentElement.textContent;
+      let n=0;
+      for(const item of d.items||[]){
+        const videoId=item.id.videoId, id='yt'+videoId, title=decode(item.snippet.title);
+        if(deleted.includes(id)||posts.some(p=>p.videoId===videoId||normTitle(p.title)===normTitle(title)))continue;
+        const channel=decode(item.snippet.channelTitle);
+        posts.push(seo({id,videoId,title,cat:categorize(title),source:channel+' (YouTube)',author:channel,link:'https://www.youtube.com/watch?v='+videoId,date:Date.parse(item.snippet.publishedAt)||Date.now()}));n++;
+      }
+      save();toast(`${n} new video posts added`);ticker();
+    }catch(err){return toast('YouTube error: '+String(err.message).replace(/<[^>]+>/g,''))}
+  }
+  render();
+});
+</script>
+</body>
+</html>
